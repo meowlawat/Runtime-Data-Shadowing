@@ -1,0 +1,8 @@
+# Downloaded or mapped clinical records must remain local.
+/reproduction/
+/data/
+/workload.tsv
+*.csv.gz
+*.o
+/native_test
+/archived_runs_recomputed.csv

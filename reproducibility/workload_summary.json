@@ -1,0 +1,17 @@
+{
+  "source_diagnosis_rows": 4506,
+  "mapped_rows": 4506,
+  "excluded_rows": 0,
+  "diagnosis_fields_truncated": 1032,
+  "missing_dictionary_titles": 0,
+  "patient_count": 100,
+  "encounters": 275,
+  "distinct_codes": 1474,
+  "icd_versions": {
+    "9": 2193,
+    "10": 2313
+  },
+  "insurance_categories": 3,
+  "age_min": 21,
+  "age_max": 91
+}

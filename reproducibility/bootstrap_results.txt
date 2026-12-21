@@ -1,0 +1,3 @@
+n=100; bootstrap replicates=100000; seed=20261218; percentile CI
+mean latency (us/op): mean=8.925630, 95% CI=[8.909710, 8.942310]
+mean throughput (attempts/s): mean=112046.880000, 95% CI=[111839.449750, 112245.320500]
